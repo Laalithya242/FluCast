@@ -1,0 +1,11 @@
+region_code,optimal_lag,max_cross_correlation,contemporaneous_corr,correlation_gain,timing_role
+hhs2,0,0.9097,0.9097,0.0,Synchronous (0 wk lag)
+hhs3,0,0.9547,0.9547,0.0,Synchronous (0 wk lag)
+hhs4,0,0.9581,0.9581,0.0,Synchronous (0 wk lag)
+hhs5,0,0.9581,0.9581,0.0,Synchronous (0 wk lag)
+hhs6,0,0.9326,0.9326,0.0,Synchronous (0 wk lag)
+hhs7,0,0.9267,0.9267,0.0,Synchronous (0 wk lag)
+hhs8,0,0.8958,0.8958,0.0,Synchronous (0 wk lag)
+hhs9,0,0.8892,0.8892,0.0,Synchronous (0 wk lag)
+hhs10,0,0.8872,0.8872,0.0,Synchronous (0 wk lag)
+hhs1,-1,0.9164,0.8998,0.0165,Lags National by 1 wk(s)

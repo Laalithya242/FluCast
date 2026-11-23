@@ -1,0 +1,240 @@
+{
+  "overall_valid": true,
+  "total_records": 8393,
+  "columns": [
+    "release_date",
+    "region",
+    "issue",
+    "epiweek",
+    "lag",
+    "num_ili",
+    "num_patients",
+    "num_providers",
+    "num_age_0",
+    "num_age_1",
+    "num_age_2",
+    "num_age_3",
+    "num_age_4",
+    "num_age_5",
+    "wili",
+    "ili"
+  ],
+  "schema": {
+    "schema_ok": true,
+    "missing_columns": [],
+    "present_columns": [
+      "release_date",
+      "region",
+      "issue",
+      "epiweek",
+      "lag",
+      "num_ili",
+      "num_patients",
+      "num_providers",
+      "num_age_0",
+      "num_age_1",
+      "num_age_2",
+      "num_age_3",
+      "num_age_4",
+      "num_age_5",
+      "wili",
+      "ili"
+    ],
+    "type_issues": []
+  },
+  "regions": {
+    "all_expected_present": true,
+    "total_regions": 11,
+    "regions_found": [
+      "hhs1",
+      "hhs10",
+      "hhs2",
+      "hhs3",
+      "hhs4",
+      "hhs5",
+      "hhs6",
+      "hhs7",
+      "hhs8",
+      "hhs9",
+      "nat"
+    ],
+    "missing_expected_regions": [],
+    "extra_regions": []
+  },
+  "missing_values": {
+    "total_rows": 8393,
+    "column_missing_summary": {
+      "release_date": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "region": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "issue": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "epiweek": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "lag": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "num_ili": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "num_patients": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "num_providers": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "num_age_0": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "num_age_1": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "num_age_2": {
+        "null_count": 8393,
+        "percent": 100.0
+      },
+      "num_age_3": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "num_age_4": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "num_age_5": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "wili": {
+        "null_count": 0,
+        "percent": 0.0
+      },
+      "ili": {
+        "null_count": 0,
+        "percent": 0.0
+      }
+    },
+    "target_variable_missing": 0,
+    "target_missing_by_region": {
+      "hhs1": 0,
+      "hhs10": 0,
+      "hhs2": 0,
+      "hhs3": 0,
+      "hhs4": 0,
+      "hhs5": 0,
+      "hhs6": 0,
+      "hhs7": 0,
+      "hhs8": 0,
+      "hhs9": 0,
+      "nat": 0
+    }
+  },
+  "duplicates": {
+    "duplicate_count": 0,
+    "has_duplicates": false,
+    "duplicate_sample": []
+  },
+  "invalid_values": {
+    "valid": true,
+    "issue_count": 0,
+    "issues": []
+  },
+  "temporal_continuity": {
+    "is_continuous": true,
+    "total_gaps_across_regions": 0,
+    "regional_continuity": {
+      "hhs1": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "hhs10": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "hhs2": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "hhs3": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "hhs4": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "hhs5": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "hhs6": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "hhs7": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "hhs8": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "hhs9": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      },
+      "nat": {
+        "total_weeks": 763,
+        "start_week": 201040,
+        "end_week": 202520,
+        "gaps_count": 0,
+        "gaps": []
+      }
+    }
+  }
+}

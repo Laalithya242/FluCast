@@ -1,0 +1,12 @@
+region_code,region_name,baseline_type,persistence_k,total_seasons,non_covid_seasons,timely_warnings,coincident_warnings,late_warnings,detection_rate_pct,mean_lead_time_weeks,median_lead_time_weeks,overall_mean_lead_weeks,total_alert_weeks,total_watch_weeks,total_normal_weeks,off_season_alert_weeks,covid_season_alert_weeks
+nat,US National,Serfling Iterative Harmonic Regression,2,15,13,13,0,0,100.0,7.38,7.0,7.38,285,55,423,55,34
+hhs1,HHS Region 1 (Boston),Serfling Iterative Harmonic Regression,2,15,13,12,0,1,92.3,7.92,7.0,5.23,275,56,432,12,26
+hhs10,HHS Region 10 (Seattle),Serfling Iterative Harmonic Regression,2,15,13,13,0,0,100.0,6.38,5.0,6.38,261,70,432,36,38
+hhs2,HHS Region 2 (New York),Serfling Iterative Harmonic Regression,2,15,13,12,0,0,92.3,6.5,6.5,6.5,257,64,442,39,29
+hhs3,HHS Region 3 (Philadelphia),Serfling Iterative Harmonic Regression,2,15,13,11,2,0,100.0,7.0,7.0,7.0,268,60,435,48,32
+hhs4,HHS Region 4 (Atlanta),Serfling Iterative Harmonic Regression,2,15,13,12,0,1,92.3,6.25,6.0,5.0,285,65,413,80,39
+hhs5,HHS Region 5 (Chicago),Serfling Iterative Harmonic Regression,2,15,13,13,0,0,100.0,8.31,8.0,8.31,289,63,411,46,29
+hhs6,HHS Region 6 (Dallas),Serfling Iterative Harmonic Regression,2,15,13,13,0,0,100.0,8.08,7.0,8.08,295,66,402,38,35
+hhs7,HHS Region 7 (Kansas City),Serfling Iterative Harmonic Regression,2,15,13,13,0,0,100.0,9.46,9.0,9.46,307,66,390,58,51
+hhs8,HHS Region 8 (Denver),Serfling Iterative Harmonic Regression,2,15,13,11,2,0,100.0,6.08,5.0,6.08,272,49,442,36,36
+hhs9,HHS Region 9 (San Francisco),Serfling Iterative Harmonic Regression,2,15,13,10,0,2,76.9,5.3,5.0,3.67,203,64,496,34,19
