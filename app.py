@@ -86,20 +86,30 @@ st.markdown("""
         border-radius: 4px;
         font-weight: bold;
     }
-    /* Viva Callout Box */
-    .viva-box {
-        background: #f0fdf4;
-        border-left: 4px solid #16a34a;
-        padding: 12px 16px;
-        border-radius: 4px;
-        margin: 14px 0;
-        font-size: 0.9rem;
-    }
-    .viva-box-title {
-        font-weight: bold;
-        color: #166534;
-        margin-bottom: 4px;
-    }
+    
+/* Viva Callout Box */
+.viva-box {
+    background: #f0fdf4;
+    color: #1f2937;
+    border-left: 4px solid #16a34a;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin: 14px 0;
+    font-size: 0.9rem;
+}
+
+.viva-box p,
+.viva-box li,
+.viva-box ol {
+    color: #1f2937;
+}
+
+.viva-box-title {
+    font-weight: bold;
+    color: #166534;
+    margin-bottom: 4px;
+}
+
     /* Medical Disclaimer Banner */
     .disclaimer-box {
         background: #fffbeb;
@@ -224,6 +234,10 @@ def main():
     scored_reg_df, serfling_meta = fit_serfling_dynamic_baseline(reg_df, target_col="weighted_ili")
     scored_reg_df = apply_early_warning_states(scored_reg_df, persistence_k=2)
 
+    display_scored_df = scored_reg_df[
+    scored_reg_df["season"].isin(display_df["season"].unique())
+].copy()
+
     # =========================================================================
     # TAB 1: SURVEILLANCE MONITOR & OVERVIEW
     # =========================================================================
@@ -237,8 +251,8 @@ def main():
         </div>
         """, unsafe_allow_html=True)
 
-        latest_record = scored_reg_df.iloc[-1]
-        prev_record = scored_reg_df.iloc[-2]
+        latest_record = display_scored_df.iloc[-1]
+        prev_record = display_scored_df.iloc[-2]
         delta_ili = latest_record["weighted_ili"] - prev_record["weighted_ili"]
 
         # Current State Badge
@@ -282,7 +296,7 @@ def main():
 
         with kpi4:
             # 52-week peak
-            last_52 = scored_reg_df.iloc[-52:]
+            last_52 = display_scored_df.tail(52)
             peak_52 = last_52["weighted_ili"].max()
             st.markdown(f"""
             <div class="metric-card">
@@ -315,7 +329,7 @@ def main():
 
         # Recent Trajectory & State Markers Chart
         st.subheader("Recent Surveillance Trajectory with Dynamic Warning Thresholds")
-        zoom_df = scored_reg_df.tail(104).copy()  # Past 2 years
+        zoom_df = display_scored_df.tail(104).copy() # Past 2 years
 
         fig, ax = plt.subplots(figsize=(13, 5), dpi=200)
         ax.plot(zoom_df["week_end"], zoom_df["weighted_ili"], color="#0f172a", linewidth=2.0, label="Observed % Weighted ILI", zorder=3)
@@ -387,7 +401,9 @@ def main():
             fig, ax = plt.subplots(figsize=(8, 4.5), dpi=200)
             # Boxplot over 52 weeks grouped by surveillance phases
             order_weeks = list(range(40, 54)) + list(range(1, 40))
-            sub_weeks = reg_df[reg_df["week"].isin(order_weeks)]
+            sub_weeks = reg_df[reg_df["week"].isin(order_weeks)].copy()
+
+
 
             sns.boxplot(
                 data=sub_weeks,
