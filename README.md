@@ -2,6 +2,13 @@
 
 FluCast is a classical time-series analysis, forecasting, and explainable early-warning system designed for regional and national Influenza-Like Illness (ILI) surveillance in the United States.
 
+## 🚀 Live Demo
+
+**Try FluCast here:** [https://flucast-ili.streamlit.app/](https://flucast-ili.streamlit.app/)
+
+Explore regional influenza-like illness surveillance, statistical forecasting, and the early-warning dashboard.
+
+
 ---
 
 ## Phase 1: Data Acquisition, Cleaning & Validation Pipeline
